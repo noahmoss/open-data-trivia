@@ -1,0 +1,4 @@
+{:paths ["src"]
+ :deps  {scicloj/tablecloth {:mvn/version "7.067"}}
+ :aliases 
+ {:neil {:project {:name open-data-trivia/open-data-trivia}}}}
